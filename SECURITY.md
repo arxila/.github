@@ -66,8 +66,8 @@ will receive timely updates and security patches.
 ## Artifact signatures
 
 Artifacts released by Arxila to Maven Central are signed with a GPG key that can be verified at the
-[Arxila organization repository][gpg-keys]. Projects released in other ways explain how to verify their downloads in
-their own `SECURITY.md` or README.
+[Arxila organization repository][gpg-keys]. Projects released in other ways sign their downloads with the same key, and
+explain how to verify them in their own `SECURITY.md` or README.
 
 [security-email]: mailto:security@arxila.io
 [gpg-keys]: https://github.com/arxila/arxila-org/blob/main/GPG-KEYS-arxila.txt
